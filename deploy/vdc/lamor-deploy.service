@@ -1,0 +1,16 @@
+[Unit]
+Description=Build and publish lamor-web from GitHub main
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=lamorweb
+Group=lamorweb
+ExecStart=/usr/local/bin/lamor-deploy
+Nice=10
+TimeoutStartSec=30min
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/lamor-web
+PrivateTmp=true

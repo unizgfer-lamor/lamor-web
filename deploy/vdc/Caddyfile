@@ -1,0 +1,31 @@
+# lamor.fer.hr on Srce VDC. Installed to /etc/caddy/Caddyfile by setup.sh.
+
+(lamor) {
+	root * /srv/lamor-web/current
+	encode zstd gzip
+	file_server
+	header /_astro/* Cache-Control "public, max-age=31536000, immutable"
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
+	}
+}
+
+# Phase 1, until FER IT points lamor.fer.hr here: plain HTTP on any address.
+:80 {
+	import lamor
+}
+
+# Phase 2, once `dig lamor.fer.hr` returns this server: delete the :80 block above,
+# uncomment the block below and run `sudo systemctl reload caddy`. Caddy then gets the
+# Let's Encrypt certificate itself and redirects HTTP to HTTPS.
+#
+# lamor.fer.hr {
+# 	import lamor
+# 	header Strict-Transport-Security "max-age=31536000"
+# }

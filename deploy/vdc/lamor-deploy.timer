@@ -1,0 +1,9 @@
+[Unit]
+Description=Check GitHub for lamor-web changes every 3 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=3min
+
+[Install]
+WantedBy=timers.target
