@@ -16,16 +16,13 @@
 	}
 }
 
-# Phase 1, until FER IT points lamor.fer.hr here: plain HTTP on any address.
-:80 {
+# lamor.fer.hr points here since 2 Dec 2026. Caddy gets the Let's Encrypt certificate
+# itself and redirects HTTP to HTTPS. Requests by IP address get the same site over HTTP.
+lamor.fer.hr {
 	import lamor
+	header Strict-Transport-Security "max-age=31536000"
 }
 
-# Phase 2, once `dig lamor.fer.hr` returns this server: delete the :80 block above,
-# uncomment the block below and run `sudo systemctl reload caddy`. Caddy then gets the
-# Let's Encrypt certificate itself and redirects HTTP to HTTPS.
-#
-# lamor.fer.hr {
-# 	import lamor
-# 	header Strict-Transport-Security "max-age=31536000"
-# }
+http://31.147.205.160 {
+	import lamor
+}

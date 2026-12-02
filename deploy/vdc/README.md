@@ -28,10 +28,9 @@ sudo -u lamorweb ln -sfn /srv/lamor-web/releases/<sha> /srv/lamor-web/current
 
 To change the server setup, edit the files here and run `sudo bash setup.sh` from a copy of this folder on the server; the script can be run again safely.
 
-## Switching lamor.fer.hr to this server
+## Domain and HTTPS
 
-1. FER IT (UITI) replaces the record `lamor.fer.hr CNAME www.fer.hr` with `lamor.fer.hr A 31.147.205.160` and removes the redirect on FER's web server.
-2. When `dig +short lamor.fer.hr` returns `31.147.205.160`, edit `/etc/caddy/Caddyfile` as its comments say (drop the `:80` block, enable the `lamor.fer.hr` block) and run `sudo systemctl reload caddy`. Caddy gets a Let's Encrypt certificate and redirects HTTP to HTTPS. Copy the change back into `Caddyfile` here.
+On 2 Dec 2026 FER IT (UITI) replaced `lamor.fer.hr CNAME www.fer.hr` with `lamor.fer.hr A 31.147.205.160` and removed their redirect. Caddy obtained a Let's Encrypt certificate the same day and renews it itself. It redirects HTTP to HTTPS and sends HSTS; the bare IP address still answers over HTTP. There is no AAAA record because the IPv6 address is not reachable from outside.
 
 ## Maintenance
 
