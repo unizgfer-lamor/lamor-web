@@ -1,15 +1,15 @@
 # Publications export report
 
-- Generated: 2026-11-17T10:44:02+00:00
-- Last sync: 2026-11-17T10:44:02+00:00 (incremental; listed 698, fetched 4, new 3, changed 0, deleted 0, errors 0)
-- Distinct CRORIS ids in the database: 698 (listed by researchers now: 698, deleted: 0, orphaned: 0)
-- Exported: **203** (68 journal, 135 conference)
+- Generated: 2026-12-08T08:49:53+00:00
+- Last sync: 2026-12-08T08:49:53+00:00 (incremental; listed 700, fetched 6, new 2, changed 4, deleted 0, errors 0)
+- Distinct CRORIS ids in the database: 700 (listed by researchers now: 700, deleted: 0, orphaned: 0)
+- Exported: **205** (69 journal, 136 conference)
 
 ## Exported per year
 
 | Year | Journal | Conference | Total |
 |---|---:|---:|---:|
-| 2026 | 6 | 6 | 12 |
+| 2026 | 7 | 7 | 14 |
 | 2025 | 5 | 13 | 18 |
 | 2024 | 3 | 6 | 9 |
 | 2023 | 2 | 9 | 11 |
@@ -26,7 +26,7 @@
 | 2012 | 3 | 8 | 11 |
 | 2011 | 4 | 13 | 17 |
 | 2010 | 4 | 8 | 12 |
-| **all** | **68** | **135** | **203** |
+| **all** | **69** | **136** | **205** |
 
 ## Not exported
 
@@ -48,10 +48,15 @@ Kept record first; the others are CRORIS double entries of the same paper.
 
 ## Changes since the previous export
 
-3 new, 0 changed, 0 removed.
+2 new, 3 changed, 0 removed.
 
-### New (3)
+### New (2)
 
-- 2026 conference [981652]: Hierarchical Path Planning of Multi-Robot Systems in Large Environments
-- 2026 conference [981680]: A Bridge Between GrapOS Embedded Applications and ROS 2 for Simulation-Based Testing
-- 2026 conference [981649]: A Pilot Study of Action Quality Assessment with Vision-Language Models on Powerlifting Video Data
+- 2026 journal [959375]: Deep recurrent visual place recognition based on softmax fine-tuned image representations
+- 2026 conference [985978]: Continuous-Time Inertial Modeling for Online Spatio-Temporal Calibration in Radar-Inertial Odometry
+
+### Changed (3)
+
+- [981652] Hierarchical Path Planning of Multi-Robot Systems in Large Environments: bib
+- [981680] A Bridge Between GrapOS Embedded Applications and ROS 2 for Simulation-Based Testing: bib
+- [981649] A Pilot Study of Action Quality Assessment with Vision-Language Models on Powerlifting Video Data: bib

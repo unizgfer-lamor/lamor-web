@@ -32,6 +32,39 @@
     "croris": 953188
   },
   {
+    "id": 959375,
+    "category": "journal",
+    "year": 2026,
+    "title": "Deep recurrent visual place recognition based on softmax fine-tuned image representations",
+    "authors": [
+      {
+        "name": "Maltar, Jurica",
+        "lab": false
+      },
+      {
+        "name": "Marković, Ivan",
+        "lab": true
+      },
+      {
+        "name": "Matijević, Domagoj",
+        "lab": false
+      },
+      {
+        "name": "Petrović, Ivan",
+        "lab": true
+      }
+    ],
+    "venue": "Engineering Review",
+    "details": "vol. 46, no. 2, p. 0",
+    "bib": {
+      "volume": "46",
+      "number": "2",
+      "pages": "0"
+    },
+    "doi": "10.30765/er.3383",
+    "croris": 959375
+  },
+  {
     "id": 945215,
     "category": "journal",
     "year": 2026,
@@ -228,7 +261,7 @@
     "venue": "MIPRO Robotics 2026 – 5th Robotics Conference (Robotics Technologies and Applications – RTA)",
     "details": "Zadar, Croatia, 9.–12. September 2026, pp. 60–65",
     "bib": {
-      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics) Proceedings",
+      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics): Proceedings",
       "publisher": "Croatian Society for Information, Communication and Electronic Technology - MIPRO",
       "address": "Zadar, Croatia",
       "pages": "60--65"
@@ -297,7 +330,7 @@
     "venue": "MIPRO Robotics 2026 – 5th Robotics Conference (Robotics Technologies and Applications – RTA)",
     "details": "Zadar, Croatia, 9.–12. September 2026, pp. 160–165",
     "bib": {
-      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics) Proceedings",
+      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics): Proceedings",
       "publisher": "Croatian Society for Information, Communication and Electronic Technology - MIPRO",
       "address": "Zadar, Croatia",
       "pages": "160--165"
@@ -353,6 +386,40 @@
       "pages": "1--6"
     },
     "croris": 938210
+  },
+  {
+    "id": 985978,
+    "category": "conference",
+    "year": 2026,
+    "title": "Continuous-Time Inertial Modeling for Online Spatio-Temporal Calibration in Radar-Inertial Odometry",
+    "authors": [
+      {
+        "name": "Štironja, Vlaho-Josip",
+        "lab": false
+      },
+      {
+        "name": "Noh, Chiyun",
+        "lab": false
+      },
+      {
+        "name": "Petrović, Luka",
+        "lab": true
+      },
+      {
+        "name": "Petrović, Ivan",
+        "lab": true
+      }
+    ],
+    "venue": "2026 IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems (MFI)",
+    "details": "Plzeň, Czech Republic, 2.–4. September 2026, pp. 1–6",
+    "bib": {
+      "booktitle": "International Conference on Multisensor Fusion and Integration for Intelligent Systems (MFI)",
+      "publisher": "The Institute of Electrical and Electronics Engineers, Inc. (IEEE)",
+      "address": "Plzeň, Czech Republic",
+      "pages": "1--6"
+    },
+    "doi": "10.1109/mfi71415.2026.11787724",
+    "croris": 985978
   },
   {
     "id": 954023,
@@ -423,7 +490,7 @@
     "venue": "MIPRO Robotics 2026 – 5th Robotics Conference (Robotics Technologies and Applications – RTA)",
     "details": "Zadar, Croatia, 9.–12. September 2026, pp. 42–47",
     "bib": {
-      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics) Proceedings",
+      "booktitle": "2026 MIPRO Robotics Technologies and Applications Conference (MIPRO Robotics): Proceedings",
       "publisher": "Croatian Society for Information, Communication and Electronic Technology - MIPRO",
       "address": "Zadar, Croatia",
       "pages": "42--47"
