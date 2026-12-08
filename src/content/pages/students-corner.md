@@ -1,7 +1,13 @@
 ---
 title: Student's corner
-description: Student theses topics (non-exhaustive list)
+description: Internships for incoming exchange students and student theses topics (non-exhaustive list)
 ---
+
+## Internships for incoming exchanges
+
+We receive many requests from students who would like to do an internship or traineeship at LAMOR through Erasmus+, CEEPUS or other exchange programmes. Our capacity to supervise visiting students is limited, so we cannot accept most of these requests.
+
+We consider only internship requests that come on the recommendation of a professor or mentor from the student's home institution. If you are interested, please ask your mentor to contact us rather than writing to the laboratory or its members directly.
 
 ## Student theses topics (non-exhaustive list)
 
