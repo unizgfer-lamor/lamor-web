@@ -12,7 +12,8 @@ lead: >-
   Slovenia.
 
 
-  The video is available at the following link:
-  [https://youtu.be/KpWnWlnKAGE?si=50ZaCMvCzLqaCa-6](https://youtu.be/KpWnWlnKAGE?si=50ZaCMvCzLqaCa-6)
+  The video is available at the following
+  [link](https://youtu.be/KpWnWlnKAGE?si=50ZaCMvCzLqaCa-6).
+attachments: []
 draft: false
 ---
